@@ -63,3 +63,8 @@ The next development stage is to acquire the required electronic components and 
 ## Project Goal
 
 The goal is to develop an affordable and easy-to-use indoor environmental monitoring device that helps users monitor room temperature and humidity and receive timely alerts when temperature levels move outside the configured range.
+
+## Wiring Diagram & Live Simulation
+![Smart Room Monitor Wokwi Simulation](wokwi-wiring.png)
+
+Live Wokwi Simulation: [View Project on Wokwi](https://wokwi.com/projects/483854088751686657)
